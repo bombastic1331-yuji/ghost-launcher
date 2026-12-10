@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MATH.LOL • GHOST Access</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 0,#35205c,#100d1b 60%);font-family:Arial,sans-serif;color:#f6f1ff}
+.panel{width:min(420px,92vw);padding:34px;border:1px solid #654b91;border-radius:22px;background:#1b1628;box-shadow:0 20px 70px #0009;text-align:center}
+.logo{font-size:46px;margin-bottom:8px}.sub{color:#c6b5e7}.field{width:100%;padding:14px;border-radius:10px;border:1px solid #705a91;background:#100d18;color:white;font-size:18px;text-align:center;letter-spacing:5px;margin:18px 0 12px}
+button{width:100%;padding:14px;border:0;border-radius:10px;background:#9b69ef;color:white;font-weight:700;font-size:15px;cursor:pointer}button:hover{background:#ad85f4}.error{min-height:20px;color:#ff9cba;font-size:13px}
+</style>
+</head>
+<body>
+<main class="panel">
+<div class="logo">👻</div><h1>GHOST</h1>
+<p class="sub">Private access portal</p>
+<form id="gate"><input id="code" class="field" type="password" inputmode="numeric" autocomplete="off" placeholder="ENTER ACCESS CODE" aria-label="Access code"><button>ENTER GHOST</button></form>
+<p id="msg" class="error" role="status"></p>
+<p class="sub" style="font-size:12px">GHOST opens in a separate about:blank tab.</p>
+</main>
+<script>
+const GHOST_CODE = "13579";
+const app = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GHOST</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c0a13;color:#f5f0ff;font:15px Arial,sans-serif}header{padding:22px 5vw;background:#171225;border-bottom:1px solid #35264d;display:flex;align-items:center;gap:14px;flex-wrap:wrap}header h1{margin:0;font-size:28px;letter-spacing:4px}header small{color:#bda9dc}.wrap{max-width:1100px;margin:auto;padding:26px 5vw}.hero{padding:28px;border-radius:18px;background:linear-gradient(120deg,#30204b,#171225);border:1px solid #513d70}.hero h2{font-size:30px;margin:0 0 8px}.search{display:flex;gap:8px;margin-top:18px}.search input{flex:1;min-width:0;padding:14px;border-radius:9px;border:1px solid #604b7c;background:#0e0b16;color:white}.search button,.tile a{background:#9463df;color:white;border:0;border-radius:9px;padding:12px 16px;text-decoration:none;font-weight:bold;cursor:pointer}.tabs{display:flex;gap:10px;margin:22px 0;flex-wrap:wrap}.tabs button{padding:10px 15px;border:1px solid #4a3764;background:#1a1426;color:#eee;border-radius:9px;cursor:pointer}.tabs button.active{background:#7147ad}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.tile{padding:18px;border:1px solid #3d2e53;background:#171222;border-radius:14px}.tile h3{margin:0 0 8px}.tile p{color:#c4b7d7;line-height:1.45}.tile a{display:inline-block;margin-top:6px}.note{color:#a99abf;font-size:12px;margin-top:28px}section[hidden]{display:none}
+</style></head><body>
+<header><div style="font-size:30px">👻</div><div><h1>GHOST</h1><small>YOUR SPACE • SEARCH • PLAY • WATCH</small></div></header>
+<main class="wrap"><div class="hero"><h2>Welcome to GHOST</h2><p>Search the web, discover browser games, and find movies from legitimate streaming sources.</p>
+<form class="search" id="search"><input id="q" placeholder="Search DuckDuckGo..." aria-label="Search DuckDuckGo"><button>SEARCH</button></form></div>
+<nav class="tabs"><button class="active" data-tab="home">Home</button><button data-tab="games">Games</button><button data-tab="movies">Movies</button><button data-tab="searchtab">Web search</button></nav>
+<section id="home"><h2>Explore</h2><div class="grid"><article class="tile"><h3>🎮 Browser games</h3><p>Play games hosted by reputable browser-game sites.</p><a href="#" data-go="games">Explore games</a></article><article class="tile"><h3>🎬 Movies</h3><p>Find free, legal movies and streaming catalogs.</p><a href="#" data-go="movies">Explore movies</a></article><article class="tile"><h3>🔎 DuckDuckGo</h3><p>Search the web with DuckDuckGo.</p><a href="#" data-go="searchtab">Open search</a></article></div></section>
+<section id="games" hidden><h2>Games</h2><div class="grid">
+<article class="tile"><h3>CrazyGames</h3><p>A catalog of browser games across many genres.</p><a href="https://www.crazygames.com/" target="_blank" rel="noopener">Visit games</a></article>
+<article class="tile"><h3>itch.io</h3><p>Discover indie games, including browser-playable titles.</p><a href="https://itch.io/games/html5" target="_blank" rel="noopener">Browse HTML5 games</a></article>
+<article class="tile"><h3>Poki</h3><p>Browse a large collection of online games.</p><a href="https://poki.com/" target="_blank" rel="noopener">Visit Poki</a></article>
+</div></section>
+<section id="movies" hidden><h2>Movies</h2><p>These catalogs help you find films available through legitimate services. Availability varies by region.</p><div class="grid">
+<article class="tile"><h3>Internet Archive</h3><p>Explore films and public-domain collections.</p><a href="https://archive.org/details/feature_films" target="_blank" rel="noopener">Browse films</a></article>
+<article class="tile"><h3>Tubi</h3><p>Free, ad-supported movies and television.</p><a href="https://tubitv.com/" target="_blank" rel="noopener">Watch on Tubi</a></article>
+<article class="tile"><h3>Pluto TV</h3><p>Free streaming channels and on-demand titles.</p><a href="https://pluto.tv/" target="_blank" rel="noopener">Explore Pluto TV</a></article>
+<article class="tile"><h3>JustWatch</h3><p>Search where a movie or show is legally streaming.</p><a href="https://www.justwatch.com/" target="_blank" rel="noopener">Find a title</a></article>
+</div></section>
+<section id="searchtab" hidden><h2>DuckDuckGo</h2><p>Search opens in this tab because some browsers block search pages inside embedded frames.</p><a class="tile" style="display:inline-block;color:white;text-decoration:none" href="https://duckduckgo.com/" target="_blank" rel="noopener">Open DuckDuckGo ↗</a></section>
+<p class="note">GHOST is a link hub. Games and streaming content are provided by their respective sites.</p></main>
+<script>
+function show(id){document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==id);document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id))}
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(a.dataset.go)}));
+document.getElementById('search').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('q').value.trim();if(q)window.open('https://duckduckgo.com/?q='+encodeURIComponent(q),'_blank','noopener')});
+</script></body></html>`;
+document.getElementById("gate").addEventListener("submit",e=>{
+ e.preventDefault();
+ if(document.getElementById("code").value!==GHOST_CODE){document.getElementById("msg").textContent="Incorrect code. Try again.";return;}
+ const w=window.open("about:blank","_blank");
+ if(!w){document.getElementById("msg").textContent="Your browser blocked the new tab. Allow pop-ups and try again.";return;}
+ w.document.open();w.document.write(app);w.document.close();
+ document.getElementById("msg").textContent="GHOST opened in a new tab.";
+});
+</script>
+</body></html>
